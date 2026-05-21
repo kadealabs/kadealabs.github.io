@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KadeaLabs</title>
+  <meta name="description" content="KadeaLabs provides tech solutions." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --color-bg: #020617;
+      --color-text: #e5e7eb;
+      --color-muted: #9ca3af;
+      --color-primary: #1fbdbe; /* your teal */
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Nunito Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--color-text);
+      background: var(--color-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 640px;
+      padding: 2.5rem 1.5rem 2.25rem;
+      text-align: center;
+    }
+
+    .logo {
+      margin-bottom: 1.75rem;
+    }
+
+    .logo img {
+      max-width: 260px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 0.75rem;
+      font-weight: 600;
+    }
+
+    p {
+      margin: 0 0 2rem;
+      font-size: 0.98rem;
+      color: var(--color-muted);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.7rem 1.4rem;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      background-color: var(--color-primary);
+      color: #020617;
+    }
+
+    .email {
+      margin-top: 0.9rem;
+      font-size: 0.82rem;
+      color: var(--color-muted);
+    }
+
+    .email a {
+      color: var(--color-primary);
+      text-decoration: none;
+    }
+
+    .email a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 2.25rem;
+      font-size: 0.78rem;
+      color: #4b5563;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">
+      
+      <img src="kadealabslogo.png" alt="KadeaLabs logo">
+    </div>
+
+    <h1>KadeaLabs provides tech solutions.</h1>
+    <p>That is the whole idea.</p>
+
+    <button class="btn" onclick="window.location.href='mailto:kadealabs@gmail.com?subject=Tech%20solutions%20from%20KadeaLabs'">
+      Email KadeaLabs
+    </button>
+
+    <div class="email">
+      or write to <a href="mailto:kadealabs@gmail.com">kadealabs@gmail.com</a>
+    </div>
+
+    <footer>
+      © <span id="year"></span> KadeaLabs
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
